@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Anand9876543/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
