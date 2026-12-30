@@ -6,12 +6,14 @@ public:
             a[s]++;
         }
         
-        vector<string> x;
+        int count=0;
         for(string s: arr){
             if(a[s]==1){
-                x.push_back(s);
+                count++;
+                if(count==k){
+                    return s;
+                }
             }
-            if(x.size()>=k) {return x[k-1];}
         }
         
         return "";
